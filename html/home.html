@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <link rel="stylesheet" href="../css/home.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Güneşin Doğduğu Şehir: Iğdır</title>
+   
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">IĞDIR</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#anasayfa">Anasayfa</a></li>
+                <li><a href="#ilceler">İlçeler</a></li>
+                <li><a href="#gecmis">Geçmisten Bugüne</a></li>
+                <li><a href="yonetim.html">Şehir Yönetimi</a></li>
+                <li><a href="#tarihce">Tarihçe</a></li>
+                <li><a href="#kultur">Kültür</a></li>
+                <li><a href="#gezilecek">Gezilecek Yerler</a></li>
+                <li><a href="#mutfak">Mutfak</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+            </ul>
+        </nav>
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="progressBar"></div>
+  </div>
+    </header>
+
+    
+
+    <section id="anasayfa" class="hero">
+        <div class="hero-content">
+            <div id="weather-container" class="weather-box">
+            <span id="city">Iğdır: </span>
+            <span id="temp">Yükleniyor...</span>
+            <span id="description"></span>
+        </div>
+            <h1>Doğu'nun Güneşi Iğdır</h1>
+            <p>Ağrı Dağı'nın eteklerinde, doğanın ve tarihin buluşma noktası.</p>
+        </div>
+    </section>
+    
+    <!-- Namaz Vakti Çubuğu -->
+<div class="prayer-times-bar">
+    <div class="container bar-content">
+        <span class="bar-title">Iğdır Namaz Vakitleri:</span>
+        <div id="times-list">
+            <span>İmsak: <b id="imsak">--:--</b></span>
+            <span>Güneş: <b id="gunes">--:--</b></span>
+            <span>Öğle: <b id="ogle">--:--</b></span>
+            <span>İkindi: <b id="ikindi">--:--</b></span>
+            <span>Akşam: <b id="aksam">--:--</b></span>
+            <span>Yatsı: <b id="yatsi">--:--</b></span>
+        </div>
+    </div>
+</div>
+
+<section id="nufus" class="container">
+    <div class="nufus-direct-area">
+        <h3 class="nufus-label">Iğdır Toplam Nüfus</h3>
+        <div class="counter" data-target="206.857">0</div>
+        <p class="nufus-sub">2025 verilerine göre resmi rakamlar.</p>
+    </div>
+</section>
+
+<section id="ilceler" class="container">
+    <h2 class="section-title">Iğdır'ın İlçeleri</h2>
+    <div class="interactive-map-wrapper">
+        <div class="map-container">
+   <svg viewBox="150 -100 1250 500" width="100%" height="auto" preserveAspectRatio="xMinYMin meet">       
+       <path id="tuzluca" class="district-path" data-name="Tuzluca" data-info="Tuzluca, Iğdır'ın batısında yer alan, tuz mağaraları ve doğal zenginlikleriyle bilinen tarihi bir ilçesidir." d="M 391.87849,40.85168 C 411.3233,53.63785 417.76316,77.94136 430.92685,96.29015 C 443.42413,117.40042 455.92141,138.51069 468.41869,159.62096 C 464.73395,174.18667 453.5047,185.06039 447.13103,197.76906 C 443.10297,212.76266 456.19773,220.91754 468.45464,211.68621 C 481.73115,202.35791 492.33444,218.13375 504.80832,220.16536 C 519.35959,222.61013 521.18737,203.63866 523.54541,193.08212 C 524.50491,178.46873 546.99492,174.79539 554.6913,186.56972 C 569.62062,197.92479 583.19904,212.98129 598.95011,222.08479 C 622.55371,220.00733 644.5259,230.53965 667.24725,235.28139 C 668.2048,220.08192 669.09248,204.8595 679.45141,192.74752 C 690.8774,174.1699 711.63361,159.40249 711.75222,135.52947 C 708.48712,120.18958 698.49034,105.81796 698.82863,89.15216 C 694.36066,74.00051 705.2187,59.67546 710.97289,46.43864 C 720.15153,37.53814 729.33017,28.63764 738.50882,19.73714 C 721.38604,23.93705 721.5141,8.44968 708.82866,3.89225 C 695.36398,5.941 688.86172,-11.61979 675.70251,-7.27621 C 662.66211,-2.20064 650.76085,-6.7301 645.19766,-19.11884 C 633.43377,-24.563422 622.75085,-31.057053 619.01036,-44.288087 C 613.83978,-58.014629 626.96274,-65.040219 637.21818,-70.803488 C 648.42547,-69.09357 666.98045,-75.13245 649.85873,-84.459015 C 639.5962,-86.072026 624.50946,-92.240038 615.81488,-84.471178 C 605.47876,-78.621873 597.46825,-61.055106 584.27734,-69.589551 C 574.4814,-69.954844 554.76448,-68.415453 554.90427,-55.637128 C 548.62692,-46.271447 532.00356,-41.613864 527.90057,-31.914714 C 536.57019,-20.77246 523.7727,-4.09767 513.3091,-15.1801 C 506.109,-26.929758 489.13546,-35.991547 495.69163,-51.524421 C 483.39195,-54.718545 471.68216,-66.917633 458.74119,-60.322147 C 449.12283,-64.128403 433.69689,-75.488561 426.42349,-66.168605 C 428.39833,-48.677141 430.37318,-31.185677 432.34802,-13.69421 C 445.57201,-11.90472 438.15726,9.4922 426.45744,12.67624 C 414.93112,22.06806 403.40481,31.45987 391.87849,40.85168 z "/>
+       <path id="merkez" class="district-path" data-name="Merkez" data-info="Merkez ilçe, Ağrı Dağı'nın eteklerinde, tarımsal üretimi ve dinamik nüfusuyla şehrin kalbidir." d="M 1020.9157,149.94347 C 1031.9419,151.32326 1050.5095,138.23737 1054.5572,153.00288 C 1051.9725,175.9106 1029.1428,190.95425 1019.892,211.77433 C 1012.17,227.35222 997.38601,241.14257 1002.0984,259.86788 C 997.45282,270.74023 1015.6156,287.93301 1002.7215,291.96451 C 969.97299,295.166 936.18059,292.44208 903.0274,293.34636 C 874.30329,292.43608 846.7344,281.45829 818.49234,276.34708 C 786.3234,264.01026 753.26552,252.88689 724.43245,233.52184 C 711.02921,226.81718 700.97511,241.45115 688.00171,237.79707 C 673.36171,238.05397 661.93185,235.74005 668.90669,218.68693 C 670.64381,197.88127 687.51577,182.16709 699.95333,166.6087 C 709.42997,153.09457 716.84862,134.88107 706.53615,119.744 C 699.98058,106.2892 698.18698,90.33359 697.95324,75.87449 C 704.10629,60.7165 708.67241,44.48283 722.94547,34.82886 C 732.57198,22.31639 739.62025,18.26693 751.47585,27.6551 C 761.13626,34.12894 774.68661,32.71037 786.8963,33.81351 C 803.49543,42.9408 821.07717,31.10509 838.72047,32.60381 C 855.76646,31.35829 872.82072,29.19568 889.82965,32.05396 C 900.66346,23.84457 909.32558,44.15567 912.35522,53.26831 C 917.70211,69.60138 916.67625,87.23508 923.26101,103.31552 C 935.05833,104.61774 951.02099,104.81718 958.64064,95.96079 C 961.68669,82.44623 954.39236,70.82223 941.3327,66.88858 C 932.25575,55.83959 959.04889,57.72732 967.15842,60.17111 C 978.42686,63.93168 994.76737,50.49823 988.38918,39.69533 C 978.5696,27.68154 962.03731,48.12391 953.5032,34.91321 C 957.1892,25.16772 971.50637,21.14245 980.84811,18.59557 C 994.04298,19.22813 1004.6443,26.97257 1016.9714,27.7107 C 1035.537,31.61696 1031.1543,41.46435 1020.7269,52.87669 C 1012.2821,65.38897 1004.0564,79.80106 1000.2632,93.91129 C 1004.8886,112.78512 1006.3818,132.96514 1019.7909,148.17586 L 1020.9101,149.9346 L 1020.9157,149.94347 z " />
+       <path id="karakoyunlu" class="district-path" data-name="Karakoyunlu" data-info="Karakoyunlu, tarihi koç başlı mezar taşları ve kadim kültürel mirasıyla öne çıkan bir ilçesidir." d="M 927.65988,33.37361 C 918.31995,38.16658 897.0708,24.01371 899.45134,31.80728 C 919.70473,50.32203 913.73934,79.83274 923.26101,103.31552 C 935.05833,104.61774 951.02099,104.81718 958.64064,95.96079 C 961.68669,82.44623 954.39236,70.82223 941.3327,66.88858 C 932.25575,55.83959 959.04889,57.72732 967.15842,60.17111 C 978.42686,63.93168 994.76737,50.49823 988.38918,39.69533 C 978.5696,27.68154 962.03731,48.12391 953.5032,34.91321 C 962.29099,21.0886 933.47114,34.95848 927.65988,33.37361 z " />
+       <path id="aralik" class="district-path" data-name="Aralık" data-info="Aralık, Türkiye'nin üç ülkeyle (Azerbaycan, İran, Ermenistan) sınırı olan tek ve en doğudaki stratejik ilçesidir."        d="M 1020.9157,149.94347 C 1031.9419,151.32326 1050.5095,138.23737 1054.5572,153.00288 C 1051.9725,175.9106 1029.1428,190.95425 1019.892,211.77433 C 1012.17,227.35222 997.38601,241.14257 1002.0984,259.86788 C 1002.8934,269.394 1002.9521,289.48854 1013.8776,289.38738 C 1032.2823,270.01099 1049.8745,249.66258 1073.7669,236.85114 C 1099.8285,222.95049 1130.6296,224.90406 1159.3348,223.75866 C 1174.305,225.54407 1188.7692,229.02998 1202.1488,236.16115 C 1206.5098,233.14129 1212.1503,255.25363 1216.498,262.10287 C 1221.5743,272.4204 1230.7994,284.98184 1240.1894,288.94749 C 1251.5095,292.01685 1264.8362,287.22227 1271.012,298.93467 C 1279.2848,305.63005 1292.4463,310.32653 1292.2838,323.94031 C 1302.3323,332.68107 1317.1816,338.28482 1319.957,352.56609 C 1321.959,368.14261 1330.7472,338.68296 1328.6444,334.49417 C 1312.7155,335.19914 1328.3977,318.86803 1317.0262,322.17277 C 1324.7804,309.57379 1305.3122,311.615 1304.6045,299.27278 C 1296.4587,291.07636 1294.6061,290.1176 1284.9028,278.21021 C 1287.6813,259.39555 1267.1497,270.81136 1268.1455,254.12087 C 1268.8597,237.13376 1240.176,248.59362 1252.1429,231.45717 C 1255.8301,216.79409 1236.718,233.77399 1228.9076,224.5017 C 1225.9296,212.17669 1201.483,212.97719 1206.671,202.64167 C 1208.6048,192.1199 1180.6634,203.47972 1191.7359,184.74958 C 1199.2995,169.60745 1175.7845,171.9529 1171.8614,159.93517 C 1162.2598,151.2539 1172.7968,136.42888 1158.6001,128.8289 C 1153.0962,119.4169 1144.2072,123.84097 1137.4331,111.56834 C 1132.3242,98.25426 1123.7912,83.77308 1107.9032,83.30069 C 1104.9268,72.26305 1090.7165,69.62171 1083.6614,59.7188 C 1075.8595,47.24069 1059.6867,58.00388 1052.4016,47.63922 C 1043.5812,38.12083 1028.7041,30.63083 1024.2147,47.6856 C 1014.3876,61.79391 1004.6809,77.7605 1000.2632,93.91129 C 1004.8886,112.78512 1006.3818,132.96514 1019.7909,148.17586 L 1020.9101,149.9346 L 1020.9157,149.94347 z " />
+    </svg>
+</div>
+        <div class="info-side">
+            <ul class="district-list">
+                <li id="list-aralik">Aralık</li>
+                <li id="list-karakoyunlu">Karakoyunlu</li>
+                <li id="list-merkez">Merkez</li>
+                <li id="list-tuzluca">Tuzluca</li>
+            </ul>
+
+            <div id="district-info-box" class="info-box">
+                <h3 id="info-title">İlçe Seçin</h3>
+                <p id="info-text">Detayları görmek için harita üzerinde bir ilçenin üzerine gelin.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="gecmis" class="container">
+    <div class="zigzag-container">
+<h2 class="ajanda-baslik">Geçmişten Bugüne</h2>
+        <div class="zigzag-line-wrapper">
+            <div class="main-horizontal-line"></div>
+            <div id="zigzagTicker" class="news-zigzag-wrapper">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="tarihce" class="container">
+    <h2 class="section-title">Tarihçe</h2>
+    <div class="tarihce-flex">
+        <div class="history-text">
+            <p> <span class="ok-isareti">&#10148;</span>Iğdır, Doğu Anadolu Bölgesi’nde yer alan ve tarih boyunca birçok medeniyete ev sahipliği yapmış önemli bir yerleşimdir. Bölgenin bilinen en eski tarihî izleri, 
+                <a href="https://tr.wikipedia.org/wiki/Urartu" target="_blank" class="ozel-kelime">Urartu Krallığı</a> 
+                dönemine kadar uzanır. Daha sonraki süreçte 
+                <a href="https://tr.wikipedia.org/wiki/Farslar" target="_blank" class="ozel-kelime">Pers İmparatorluğu</a>, 
+                <a href="https://tr.wikipedia.org/wiki/Roma" target="_blank" class="ozel-kelime">Roma İmparatorluğu</a> 
+                ve <a href="https://tr.wikipedia.org/wiki/Bizans_İmparatorluğu" target="_blank" class="ozel-kelime">Bizans İmparatorluğu</a> 
+                gibi büyük güçlerin egemenliğinde kalmıştır. 11. yüzyıldan itibaren Türklerin Anadolu’ya yerleşmesiyle birlikte bölge Türk hâkimiyetine girmiş, 
+               <a href="https://tr.wikipedia.org/wiki/Selçuklu_Hanedanı" target="_blank" class="ozel-kelime">Selçuklu Devleti</a> 
+               ve sonrasında Osmanlı Devleti yönetimi altında gelişimini sürdürmüştür. Iğdır, stratejik konumu nedeniyle tarih boyunca sık sık el değiştirmiş, özellikle 19. ve 20. yüzyıllarda Rusya ile Osmanlı arasında önemli mücadelelere sahne olmuştur. Nihayetinde 
+               <a href="https://tr.wikipedia.org/wiki/Kurtuluş_Savaşı" target="_blank" class="ozel-kelime">Kurtuluş Savaşı</a> sonrasında Türkiye topraklarına katılmış ve Cumhuriyet döneminde il statüsü kazanmıştır. Günümüzde ise tarihî zenginliği ve kültürel çeşitliliği ile dikkat çeken bir şehir olarak varlığını sürdürmektedir.</p>
+               <p><span class="ok-isareti">&#10148;</span>Cumhuriyet dönemiyle birlikte dinamik bir gelişim sürecine giren Iğdır, üç ülkeye (Ermenistan, Nahçıvan/Azerbaycan, İran) sınırı olan Türkiye'nin 
+               tek şehri unvanıyla jeopolitik açıdan eşsiz bir konuma sahiptir. Bu stratejik konumi, kenti bölgenin önemli bir ticaret ve lojistik merkezi haline getirmiştir. 
+               Ağrı Dağı'nın eteklerinde yer alan ve mikroklima iklimi sayesinde Doğu'nun Çukurova'sı olarak anılan Iğdır, zengin tarım çeşitliliği, köklü gelenekleri ve farklı kültürlerin harmanlandığı toplumsal yapısıyla günümüzde de canlı bir kültür odağı olmayı sürdürmektedir.</p>
+            </div>
+
+            <div class="history-image">
+           <img src="../gorseller/kılıclaar.png" alt="tarih">
+           </div>
+        </div>
+</section>
+
+<h2 class="section-title" id="kultur">Kültür</h2>
+<section class="culture-wrapper">
+    <!-- SOL KARTLAR -->
+    <div class="culture-cards">
+        <div class="culture-card" data-type="elsanatlari">
+            <h3>🧵 Geleneksel El Sanatları</h3>
+        </div>
+        <div class="culture-card" data-type="turku">
+            <h3>🎶 Türküler</h3>
+        </div>
+        <div class="culture-card" data-type="efsane">
+            <h3>🧿 Efsaneler </h3>
+        </div>
+        <div class="culture-card" data-type="halkoyunlari">
+            <h3>💃 Halk Oyunları ve Yöresel Kıyafetler</h3>
+        </div>
+    </div>
+
+    <!-- SAĞ PANEL -->
+    <div class="culture-panel" id="panel">
+       <button class="close-btn" id="closeBtn">✖</button>
+        <h2 id="panelTitle">Başlık</h2>
+        <p id="panelText">İçerik burada görünecek...</p>
+        <div class="panel-images">
+            <img id="img1" src="" alt="">
+            <img id="img2" src="" alt="">
+        </div>
+    </div>
+</section>
+
+
+    <section id="gezilecek" class="container">
+        <h2 class="section-title">Gezilecek Yerler</h2>
+        <div class="gezilecek-grid">
+            <div class="card">
+                <img src="../gorseller/agri.jpg" alt="Ağrı Dağı">
+                <div class="card-info">
+                    <h3>Ağrı Dağı</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Türkiye’nin en yüksek dağı olan Ağrı Dağı’nın büyük bir bölümü de il sınırları içinde kalmaktadır. 
+                        Ağrı Dağı hakkında pek çok efsane vardır. Bunlardan en bilineni Nuh’un gemisidir. İncil, Tevrat, 
+                        Kur’an gibi kutsal kitaplarda bahsedilen ve ünlü Sümer destanı “Gılgamış”ta da geçen tufandan sonra Nuh’un 
+                        gemisinin Ağrı Dağı’nda karaya oturduğu inancı yaygındır.</p>
+                         <a href="https://www.google.com/maps/place/A%C4%9Fr%C4%B1+Da%C4%9F%C4%B1/@39.8216222,44.1486459,11z/data=!4m10!1m2!2m1!1zQcSfcsSxIERhxJ_EsSwgScSfZMSxciBNZXJrZXosIEnEn2TEsXIsIERvxJ91IEFuYWRvbHUgQsO2bGdlc2ksIFR1cmNoaWE!3m6!1s0x4014d3da587b9855:0xc8c9aef62b53e7cc!8m2!3d39.7036405!4d44.2993084!15sCkdBxJ9yxLEgRGHEn8SxLCBJxJ9kxLFyIE1lcmtleiwgScSfZMSxciwgRG_En3UgQW5hZG9sdSBCw7ZsZ2VzaSwgVHVyY2hpYVpFIkNhxJ9yxLEgZGHEn8SxIGnEn2TEsXIgbWVya2V6IGnEn2TEsXIgZG_En3UgYW5hZG9sdSBiw7ZsZ2VzaSB0dXJjaGlhkgETaGlzdG9yaWNhbF9sYW5kbWFya5oBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydFdSMUZ1U2xWWFJFNDJWREZhUWs0elNsVk5NVGxFVVZjeGFWRnVZeEFC4AEA-gEFCKkDEEs!16s%2Fg%2F11b6pnhdrw?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" class="btn-primary" target="_blank" >Konum</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../gorseller/meteor.jpg" alt="Meteor Çukuru">
+                <div class="card-info">
+                    <h3>Meteor Çukuru</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Iğdır'ın Aralık ilçesine bağlı Korhan Yaylası'nda, Ağrı Dağı'nın eteklerinde yer alan Korhan Meteor Çukuru, 
+                        dünyanın en büyük ikinci göktaşı çukuru olarak kabul edilir.1892 yılında bir göktaşının düşmesiyle oluştuğu söylenen bu doğal oluşum, 
+                        hem bilimsel hem de turistik açıdan büyük bir öneme sahiptir. Iğdır'ın turizm potansiyelini artıran bu eşsiz destinasyon, 
+                        her yıl binlerce yerli ve yabancı turisti kendine çeker.</p>
+                        <a href="https://www.google.com/maps/place/Korhan+Meteor+%C3%87ukuru/@39.790916,44.1962449,17z/data=!4m16!1m9!4m8!1m0!1m6!1m2!1s0x406b2d0e231f4147:0x18b39f656ccd6e4e!2zS29yaGFuIE1ldGVvciDDh3VrdXJ1LCBBxJ9yxLEgRGHEn8SxIE1pbGxpIFBhcmvEsSwgQcSfcsSxLCBJxJ9kxLFyIE1lcmtlei9JxJ9kxLFy!2m2!1d44.1988198!2d39.790916!3m5!1s0x406b2d0e231f4147:0x18b39f656ccd6e4e!8m2!3d39.790916!4d44.1988198!16s%2Fg%2F11f90q2qps?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" class="btn-primary" target="_blank">Konum</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../gorseller/tuzmagarasi.jpg" alt="Tuz Mağaraları">
+                <div class="card-info">
+                    <h3>Tuz Mağaraları</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Doğal oluşumlarıyla dikkat çeken Tuzluca Tuz Mağaraları, sağlık turizmi açısından büyük bir öneme sahiptir. Mağaralardan çıkan 
+                        tuzların astım, bronşit ve solunum yolu hastalıklarına iyi geldiği bilinmektedir. Aynı zamanda bu mağaralar, içerdiği mineraller ve 
+                        eşsiz atmosferiyle doğa severlerin ilgisini çekmektedir. Ziyaretçiler burada mağaraların serin havasını soluyarak,
+                        doğanın sunduğu bu mucizevi ortamı deneyimleyebilirler.</p>
+                        <a href="https://www.google.com/maps/place/Tuzluca+Tuz+Ma%C4%9Faras%C4%B1/@40.0511218,43.6635644,17z/data=!3m1!4b1!4m16!1m9!4m8!1m0!1m6!1m2!1s0x406b01547878205f:0xc1de2a8a4df7c5d5!2zVHV6bHVjYSBUdXogTWHEn2FyYXPEsSwgQcWfYcSfxLEsIDc2OTAwIFR1emx1Y2EvScSfZMSxcg!2m2!1d43.6661393!2d40.0511218!3m5!1s0x406b01547878205f:0xc1de2a8a4df7c5d5!8m2!3d40.0511218!4d43.6661393!16s%2Fg%2F11f15gqwg2?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" class="btn-primary" target="_blank">Konum</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../gorseller/gokkusagi.png" alt="Ağrı Dağı">
+                <div class="card-info">
+                    <h3>Gökkuşağı Tepeleri</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Türkiye'nin en doğusunda yer alan Gökkuşağı Tepeleri, doğal yapısı ve rengarenk görüntüsüyle yurt içi ve dışından ziyaretçilerin 
+                        ilgisini çeker.Iğdır'ın Tuzluca ilçesinde bulunan tepeler, farklı boyutlarının yanı sıra kahverengi, yeşil, sarı, mor ve 
+                        beyaz renkleri ile adeta bir boya paletini andırır.Tepelerin yüksekliği ortalama 100-150 metre arasında değişir. 
+                        Tepelerin oluşumunun ise jeolojik süreçler sonucunda meydana geldiği düşünülür. 
+                        Burada, doğa yürüyüşü, piknik, kamp ve bisiklet gibi aktiviteler yapılabilir.</p>
+                        <a href="https://www.google.com/maps/place/TUZLUCA+G%C3%96KKU%C5%9EA%C4%9EI+TEPELER%C4%B0/@40.0733491,43.6604371,17z/data=!4m10!1m2!2m1!1zxLHEn2TEsXIgZ8O2a2t1xZ9hxJ_EsSB0ZXBlbGVyaQ!3m6!1s0x406b013e2bfed06b:0xb662e2a957353499!8m2!3d40.0736408!4d43.6643575!15sCh_EscSfZMSxciBnw7Zra3XFn2HEn8SxIHRlcGVsZXJpkgESdG91cmlzdF9hdHRyYWN0aW9u4AEA!16s%2Fg%2F11t882b_9r?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" class="btn-primary" target="_blank">Konum</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src = "../gorseller/kılıçlar.jpg" alt="kılıçlar">
+                <div class="card-info">
+                    <h3>Iğdır Soykırım Anıtı ve Müzesi</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Iğdır Soykırım Anıtı ve Müzesi, Türkiye’nin en yüksek anıtı olarak dikkat çekiyor. 
+                        Bu anıt Türk şehitlerini sembolize etmek ve onların hatırasını yaşatmak amacıyla inşa edildi. 
+                        Anıt, beş kılıçtan oluşan bir yapıya sahip. Kılıçların kabzalarında farklı tarihi devirlerin askerleri tasvir edildi. 
+                        Bunlar Hun, Göktürk, Selçuklu, Osmanlı ve Türkiye askerleri olarak biliniyor. Anıtın etrafı yeşil alan ve park olarak düzenlendi. 
+                        Yapının içinde ise bir müze de bulunuyor.</p>
+                        <a href="https://www.google.com/maps/place/I%C4%9Fd%C4%B1r+Soyk%C4%B1r%C4%B1m+An%C4%B1t%C4%B1+ve+M%C3%BCzesi/@39.9369193,44.0768684,17z/data=!3m1!4b1!4m6!3m5!1s0x406adf30932977a1:0x5f84ca7f48e36eaf!8m2!3d39.9369193!4d44.0794433!16s%2Fm%2F0134qzb6?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" class="btn-primary" target="_blank">Konum</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../gorseller/kuş cenneti.png" alt="kuşlar">
+                <div class="card-info"> 
+                <h3>Aras Kuş Cenneti</h3>
+                <p><span class="ok-isareti">&#10148;</span>Burası, üç kıtanın kesişim noktasında yer alması nedeniyle çok sayıda kuş türüne ev sahipliği yapıyor. 
+                    Aras Kuş Cenneti’nde, 2006 yılından beri Kuzey Doğa Derneği tarafından kuş halkalama ve araştırma çalışmaları yürütülüyor. 
+                    Burada, her mevsim farklı kuş türleriyle karşılaşmak mümkün. Örneğin, 2023 sezonunda 101 farklı tür halkalandı. 
+                    Bunlar arasında, ilk kez halkalanan kızkuşu, nadir görülen kara leylek, renkli ve şirin sığırcık gibi kuşlar bulunuyor.</p>
+                    <a href="https://www.google.com/maps/place/Aras+Ku%C5%9F+Ara%C5%9Ft%C4%B1rma+ve+E%C4%9Fitim+Merkezi/@40.119556,43.5770561,17z/data=!3m1!4b1!4m6!3m5!1s0x406baa51dce92bfd:0x7cbed9594b3c7d98!8m2!3d40.119556!4d43.579631!16s%2Fg%2F11fzffdsmm?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" class="btn-primary" target="_blank">Konum</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../gorseller/ejder kervan sarayı.png" alt="kervansaray">
+            <div class="card-info">
+                <h3>Ejder Kervansarayı</h3>
+                <p><span class="ok-isareti">&#10148;</span> Asya’dan gelen İpek Yolu kervanların geçiş noktasında bulunan Iğdır ve çevresinde birçok kervansaray yer alır.
+                    Bu kervansarayların en tanınmışı ise Ejder Kervansarayıdır. Iğdır’a yaklaşık 15 km uzaklıkta Harmandöven Köyü’nde bulunan kervansaray; 
+                    12. yüzyılda Surmari Emri Şerafettin Ejder tarafından yaptırılmıştır. Batum, Tiflis, Bakü, Şirvan, Divin ve Ani şehirlerine uğradıktan sonra Iğdır’a gelen kervanların konakladığı kervansaray, 
+                    şehrin Selçuklu döneminden kalma en önemli yapılardan biridir.</p>
+                    <a href="https://www.google.com/maps/place/Tarihi+I%C4%9Fd%C4%B1r+Kervansaray%C4%B1/@39.8367429,43.8368357,17z/data=!3m1!4b1!4m6!3m5!1s0x406b3dc2ccbce8fb:0x96b727a20d6e13a!8m2!3d39.8367388!4d43.8394106!16s%2Fg%2F11bwdsjkbz?entry=ttu&g_ep=EgoyMDI2MDUxNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn-primary">Konum</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../gorseller/balık göl.png" alt="balık göl">
+            <div class="card-info">
+                <h3>Balık Gölü</h3>
+                <p><span class="ok-isareti">&#10148;</span>Iğdır ve Ağrı sınırları içinde yer alan Balık Gölü, bölgenin en yüksek rakımlı göllerinden biridir. Doğal güzelliği ve sakin atmosferiyle ziyaretçilerine huzurlu bir ortam sunar. 
+                    Özellikle yaz aylarında serin havası ve berrak sularıyla doğa severlerin ve kampçıların uğrak noktalarından biri haline gelir. Gölde sazan ve alabalık gibi balık türleri yaşadığı için amatör balıkçılık yapmak isteyenler 
+                    için de güzel bir alternatif sunmaktadır.Çevresinde kamp ve piknik yapmalık alanların olduğu bu göl birçok efsaneye de konu olmuştur.</p>
+                    <a href="https://www.google.com/maps/place/Bal%C4%B1k+G%C3%B6l%C3%BC/@39.8402275,43.6330805,11z/data=!4m10!1m2!2m1!1zxLHEn2TEsXIgYmFsxLFrbMSxIGfDtmw!3m6!1s0x406b6a3490a7a755:0xb472e56039fcea65!8m2!3d39.75967!4d43.5736574!15sChfEscSfZMSxciBiYWzEsWtsxLEgZ8O2bJIBBGxha2XgAQA!16s%2Fg%2F122r7fmh?entry=ttu&g_ep=EgoyMDI2MDUxNy4wIKXMDSoASAFQAw%3D%3D" class="btn-primary" target="_blank">Konum</a>
+            </div>
+        </div>
+    
+     </div>
+    </section>
+
+    <div class="otel-yonlendirme">
+    <div class="otel-icerik">
+        <h4>Iğdır'da Konaklama</h4>
+        <p>Gezilecek yerleri keşfederken konforlu bir mola verin. Iğdır'daki en uygun otel seçeneklerini incelemek ve rezervasyon yapmak için tıklayın.</p>
+    </div>
+    <a href="https://www.etstur.com/Igdir-Otelleri" target="_blank" class="otel-btn">Otelleri Listele</a>
+</div>
+
+
+<section id="mutfak" class="bg-white">
+    <div class="container">
+        <h2 class="section-title">Iğdır Mutfağı</h2>
+        <div class="flex-content">
+            
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Bozbaş ;</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Iğdır'ın en meşhur yemeği olan Bozbaş (Piti), özel kaplarda pişirilen, kuzu eti ve nohutun eşsiz birleşimidir. 2021 yılında Mahreç işareti alarak tescillenmiştir. Özellikle soğuk kış günlerinde akşam sofraları için hazırlanan bozbaş, restoranlarda kendi özel tasında pişirilerek servis edilir.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/Bozbaş.jpg" alt="Iğdır Yemekleri" class="rounded-img">
+                </div>
+            </div>
+
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Iğdır Kayısısı (Şalağı);</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Dünyaca ünlü olan ve sadece Iğdır yöresi ile Kağızman'da yetişen bu kayısı türünün şekli eliptik olup simetrik bir yapıya sahiptir.  Erkenci bir çeşit olduğundan Haziran ayının son haftasında olgunlaşmaya başlar. Iğdır'ın en yaygın kayısı türü olan Şalak çeşidinin birçok faydası olduğu bilinmektedir. 2013 yılında Rusya'ya 1.500 ton kayısı ihracatı yapılmıştır.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/kayisi.jpg" alt="kayısı" class="rounded-img">
+                </div>
+            </div>
+
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Patlıcan Reçeli ;</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Patlıcan reçelinin hazırlanışı diğer reçellere göre oldukça farklılık gösterir ve özel bir işlem gerektirir. Iğdır’da “kara badımcan” olarak bilinen küçük patlıcan çeşidi ile üretilen reçel için patlıcanlar, kireç suyuna yatırılma, kabukları el yordamıyla soyulma ve kaynatılma gibi birçok işlemden geçer. Son olarak limon eklenerek bir süre daha kaynatılan reçel, kavanozlanarak tüketime hazır hale gelir.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/patlıca reçeli.jpg" alt="patlıcan reçeli" class="rounded-img">
+                </div>
+            </div>
+
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Taş Köfte ;</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Taş Köfte, Iğdır’ın Türk mutfağına kazandırdığı bir diğer gastronomi değeridir. Uzun yıllardır mutfaklarda kendine has bir yer edinmiş Taş Köfte, yapım tekniği ve lezzetiyle bir fark yaratmaktadır. Taş köftenin içine konulan erik de bu yemeğin özgünlüğünü artırmaktadır. Taş köfte yemeği, 2017 yılından bu yana Mahreç İşareti’ne sahiptir.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/taş köfte.png" alt="taş köfte" class="rounded-img">
+                </div>
+            </div>
+
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Ayran Aşı Çorbası ;</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Ayranaşı, Türk mutfağının temel taşlarından biri olan ve yörede sevilen bir çorbadır. Hem doyurucu hem de besleyici olması sebebiyle yediden yetmişe herkesin severek yediği bu lezzet, Iğdır’ın sıcak yaz aylarında serinletici bir alternatiftir. Nohut, buğday ve yoğurttan hazırlanan bu faydalı lezzetin tadına bakılması tavsiye edilir.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/ayran aşı.jpg" alt="ayran aşı" class="rounded-img">
+                </div>
+            </div>
+
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Omaç Aşı ;</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Neredeyse iki asırdır Iğdır yöresinde bilinen ve halk arasında büyük beğeni toplayan Omaç Aşı, 2021 yılında Mahreç işareti alarak tescillenmiş özel bir lezzettir.Özellikle kış aylarında tercih edilen bu yemek, Iğdır mutfağının en özgün tariflerinden biridir. Omaç aşının en önemli malzemesi, labada ya da kurutulmuş evelik adı verilen ve Iğdır bölgesinde yetişen özel bir sebzedir.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/omaç aşı.png" alt="omaç aşı" class="rounded-img">
+                </div>
+            </div>
+            
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Kırmızı Gül Reçeli ;</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Iğdır’a özgü reçel çeşitleri arasında görsel şölenin yanı sıra lezzet açısından da bambaşka bir deneyim sunan kızıl gül reçeli, şehrin en özel ürünlerinden biridir. Kendine has pembe rengiyle sofralarınıza renk katan bu reçel, özellikle kahvaltı sofralarının vazgeçilmezleri arasında yer alır.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/gül reçeli.png" alt="gül reçeli" class="rounded-img">
+                </div>
+            </div>
+
+            <div class="mutfak-item">
+                <div class="text-area">
+                    <h3>Bağa Yaprak Sarması ;</h3>
+                    <p><span class="ok-isareti">&#10148;</span>Bağa yaprağı veya sinir otu,Iğdır’da aynı diğer bitki yaprakları gibi salamura hali de bulunmakta ve tüketilmektedir. Bağa yaprağının ilginç bir özelliği ise eski zamanlardan itibaren açık yaraların tedavisinde kullanılmasıdır. Özellikle çocukların ufak yaralanmalarında bağa yapraklarını çiğnenerek yara üstüne kapatılır ya da ezilerek merhem şeklinde sürülür.</p>
+                </div>
+                <div class="image-area">
+                    <img src="../gorseller/yaprak sarması.png" class="rounded-img">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container" id="galeri">
+<h2 class="section-title">Galeri</h2>
+    <!-- 1. BÖLÜM: COĞRAFİ GÜZELLİKLER -->
+    <div class="gallery-section">
+        <h2 class="category-title">Coğrafi Güzellikler ve Tarih</h2>
+        <div class="carousel">
+            <button class="nav-btn prev-btn">&#10094;</button>
+            <div class="carousel-track">
+                <div class="slide-item"><img src="../gorseller//galeri/Ekran görüntüsü 2026-05-26 172018.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 134926.png"></div>
+                <div class="slide-item"><img src="../gorseller//galeri/Ekran görüntüsü 2026-05-26 172030.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-26 172042.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 123641.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-26 172109.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 131922.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/irem bağı.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-26 171900.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-26 172139.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 135301.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 135157.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-26 172150.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 123820.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 135151.png"></div>
+            </div>
+            <button class="nav-btn next-btn">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- 2. BÖLÜM: GELENEKSEL KÜLTÜR -->
+    <div class="gallery-section">
+        <h2 class="category-title">Geleneksel Kültür ve Yaşam</h2>
+        <div class="carousel">
+            <button class="nav-btn prev-btn">&#10094;</button>
+            <div class="carousel-track">
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-07 124546.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-26 173242.png"></div>
+                <div class="slide-item"><img src="../gorseller/kafkaas.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-26 173036.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 132256.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 132104.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 132051.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 134951.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 135006.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 135115.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 135137.png"></div>
+    
+            </div>
+            <button class="nav-btn next-btn">&#10095;</button>
+        </div>
+    </div>
+
+    <div class="gallery-section">
+        <h2 class="category-title">Şehir Merkezinden Kareler</h2>
+        <div class="carousel">
+            <button class="nav-btn prev-btn">&#10094;</button>
+            <div class="carousel-track">
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 123757.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 123812.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 133756.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 133905.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 194416.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 194650.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 195820.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 200038.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 200107.png"></div>
+                <div class="slide-item"><img src="../gorseller/galeri/Ekran görüntüsü 2026-05-27 200512.png"></div>
+            </div>
+            <button class="nav-btn next-btn">&#10095;</button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>
+        &copy; 2026 Iğdır Şehir Rehberi.
+        Tüm Hakları Saklıdır.
+    </p>
+    <p class="footer-credit">
+        Tasarım ve Geliştirme:
+        <a href="https://github.com/elifakts81"
+           class="developer-link"
+           target="_blank">
+            Elif AKTAŞ
+            <i class="fa-brands fa-github"></i>
+        </a>
+    </p>
+
+</footer>
+
+<button id="topBtn" class="top-btn">⬆</button>
+    <script src="../js/home.js"></script>
+</body>
+</html>
