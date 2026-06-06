@@ -199,7 +199,7 @@ const data = {
             "Kafkas Halıları",
             "Karabağ Kilimleri",   
         ],
-        images: ["../gorseller/hali.png", "../gorseller/halı.png"]
+        images: ["gorseller/hali.png", "gorseller/halı.png"]
     },
 
     turku: {
@@ -219,7 +219,7 @@ const data = {
             "Turnam Gider Olsan Bizim Ellere",
             "Üzerliyim Çaddasın",
         ],
-        images: ["../gorseller/turkuler.jpg", "../gorseller/türküü.jpg"]
+        images: ["gorseller/turkuler.jpg", "gorseller/türküü.jpg"]
     },
 
     efsane: {
@@ -238,7 +238,7 @@ const data = {
             "Cızırdaklı köyünde dolaşan ve Büyük Ağrı çevresinde geçen efsaneleri kapsar.",
             
         ],
-        images: ["../gorseller/sahmeran.jpg", "../gorseller/ag.jpg"]
+        images: ["gorseller/sahmeran.jpg", "gorseller/ag.jpg"]
     },
 
     halkoyunlari: {
@@ -260,7 +260,7 @@ const data = {
             "Gazağı",
             "Tamara ' dır",
         ],
-            images: ["../gorseller/kafkas.png", "../gorseller/oyun.png"]
+            images: ["gorseller/kafkas.png", "gorseller/oyun.png"]
     },
 };
 
